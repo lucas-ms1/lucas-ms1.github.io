@@ -1,5 +1,11 @@
 [
   {
+    "id": "118",
+    "title": "A Concept of Limits",
+    "author": "Donald W. Hight",
+    "category": "math"
+  },
+  {
     "title": "A Primer of Lebesgue Integration",
     "author": "H.S. Bear",
     "category": "math",
@@ -18,8 +24,14 @@
     "coverNote": "Technical report: cover still to be matched to Volume II."
   },
   {
+    "id": "119",
+    "title": "Advanced Linear Algebra, 3rd edition",
+    "author": "Steven Roman",
+    "category": "math"
+  },
+  {
     "title": "Advances in Stochastic Models for Reliability, Quality and Safety",
-    "author": "V.G. Kulkarni",
+    "author": "Kahle, Collani, Franz, & Jensen (Eds.)",
     "category": "math",
     "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-1-4612-2234-7",
     "sourceUrl": "https://link.springer.com/book/10.1007/978-1-4612-2234-7",
@@ -36,6 +48,12 @@
     "coverSource": "www.ebooks.com",
     "id": "003",
     "coverFile": "assets/library-covers/003.jpg"
+  },
+  {
+    "id": "120",
+    "title": "An Elementary Introduction to the Wolfram Language",
+    "author": "Stephen Wolfram",
+    "category": "math"
   },
   {
     "title": "Analysis I",
@@ -68,6 +86,12 @@
     "coverSource": "Open Library · matched title and author",
     "coverFile": "assets/library-covers/006.jpg",
     "coverUrl": "https://covers.openlibrary.org/b/id/4088504-L.jpg?default=false"
+  },
+  {
+    "id": "121",
+    "title": "Approximation of Functions",
+    "author": "G. G. Lorentz",
+    "category": "math"
   },
   {
     "title": "Artificial Intelligence and Symbolic Computation",
@@ -119,6 +143,12 @@
     "coverNote": "Journal entry: the issue is not specified in the original catalog."
   },
   {
+    "id": "122",
+    "title": "Differential Equations",
+    "author": "Forest Ray Moulton",
+    "category": "math"
+  },
+  {
     "title": "Entropy: A Very Short Introduction",
     "author": "Binney",
     "category": "math",
@@ -137,6 +167,12 @@
     "coverSource": "Google Books",
     "id": "013",
     "coverFile": "assets/library-covers/013.jpg"
+  },
+  {
+    "id": "123",
+    "title": "Fourier Transforms in the Complex Domain",
+    "author": "R. C. Paley & N. Wiener",
+    "category": "math"
   },
   {
     "title": "Functional Analysis",
@@ -167,6 +203,12 @@
     "coverSource": "www.jarir.com",
     "id": "016",
     "coverFile": "assets/library-covers/016.jpg"
+  },
+  {
+    "id": "124",
+    "title": "Handbook of Statistics, Volume 2: Classification, Pattern Recognition and Reduction of Dimensionality",
+    "author": "P. R. Krishnaiah & L. N. Kanal (Eds.)",
+    "category": "math"
   },
   {
     "title": "Introductory Discrete Mathematics",
@@ -252,10 +294,9 @@
   },
   {
     "title": "Model Theory and Its Applications",
-    "author": "Christian Jensen",
+    "author": "Ralph Kopperman",
     "category": "math",
     "id": "025",
-    "catalogNote": "Catalog author/title combination needs confirmation before assigning a cover.",
     "coverNote": "Catalog author/title combination needs confirmation before assigning a cover."
   },
   {
@@ -330,6 +371,12 @@
     "coverFile": "assets/library-covers/032.jpg"
   },
   {
+    "id": "125",
+    "title": "Quantum Computing Since Democritus",
+    "author": "Scott Aaronson",
+    "category": "math"
+  },
+  {
     "title": "Real Mathematical Analysis",
     "author": "Charles Chapman Pugh",
     "category": "math",
@@ -381,6 +428,12 @@
     "coverUrl": "https://covers.openlibrary.org/b/isbn/0125649215-L.jpg?default=false"
   },
   {
+    "id": "126",
+    "title": "Statistical Decision Theory in Perception and Cognition",
+    "author": "F. Gregory Ashby",
+    "category": "math"
+  },
+  {
     "title": "Statistical Inference",
     "author": "Casella & Berger",
     "category": "math",
@@ -399,6 +452,12 @@
     "coverSource": "link.springer.com",
     "id": "039",
     "coverFile": "assets/library-covers/039.jpg"
+  },
+  {
+    "id": "127",
+    "title": "Stochastic Control of Hereditary Systems and Applications",
+    "author": "Mou-Hsiung Chang",
+    "category": "math"
   },
   {
     "title": "Stochastic Differential Equations",
@@ -429,6 +488,12 @@
     "coverSource": "link.springer.com",
     "id": "042",
     "coverFile": "assets/library-covers/042.jpg"
+  },
+  {
+    "id": "128",
+    "title": "Stopping Times and Directed Processes",
+    "author": "Edgar & Sucheston",
+    "category": "math"
   },
   {
     "title": "The Lyapunov Matrix Equation in System Stability and Control",
@@ -479,6 +544,12 @@
     "coverUrl": "https://covers.openlibrary.org/b/id/10084985-L.jpg?default=false"
   },
   {
+    "id": "129",
+    "title": "Topics in Complex Function Theory",
+    "author": "Maurice Heins",
+    "category": "math"
+  },
+  {
     "title": "Topology and Borel Structure",
     "author": "Christensen",
     "category": "math",
@@ -504,6 +575,30 @@
     "coverSource": "books.apple.com",
     "id": "050",
     "coverFile": "assets/library-covers/050.jpg"
+  },
+  {
+    "id": "130",
+    "title": "Banking: A Very Short Introduction",
+    "author": "John Goddard & John O. S. Wilson",
+    "category": "economics"
+  },
+  {
+    "id": "131",
+    "title": "Basic Econometrics",
+    "author": "Damodar N. Gujarati",
+    "category": "economics"
+  },
+  {
+    "id": "132",
+    "title": "Behavioural Economics: A Very Short Introduction",
+    "author": "Michelle Baddeley",
+    "category": "economics"
+  },
+  {
+    "id": "133",
+    "title": "Boom: Bubbles and the End of Stagnation",
+    "author": "Byrne Hobart & Tobias Huber",
+    "category": "economics"
   },
   {
     "title": "Competitive Agents in Certain and Uncertain Markets",
@@ -573,6 +668,12 @@
     "coverSource": "www.stata.com",
     "id": "057",
     "coverFile": "assets/library-covers/057.jpg"
+  },
+  {
+    "id": "134",
+    "title": "Econometric Modeling",
+    "author": "David F. Hendry & Bent Nielsen",
+    "category": "economics"
   },
   {
     "title": "Economic Growth and Development",
@@ -652,6 +753,12 @@
     "lookupIsbn": "9781475573664"
   },
   {
+    "id": "135",
+    "title": "Inference, Method and Decision",
+    "author": "Roger D. Rosenkrantz",
+    "category": "economics"
+  },
+  {
     "title": "International Economics",
     "author": "Thomas Pugel",
     "category": "economics",
@@ -677,7 +784,7 @@
   },
   {
     "title": "Learning to Become Rational",
-    "author": "Michael Zenner",
+    "author": "Markus Zenner",
     "category": "economics",
     "id": "068",
     "lookupIsbn": "9783540612797",
@@ -687,6 +794,18 @@
     "coverSource": "Open Library · bibliographically matched ISBN",
     "coverFile": "assets/library-covers/068.jpg",
     "coverUrl": "https://covers.openlibrary.org/b/id/3850140-L.jpg"
+  },
+  {
+    "id": "136",
+    "title": "Likelihood-Based Inference in Cointegrated Vector Autoregressive Models",
+    "author": "Søren Johansen",
+    "category": "economics"
+  },
+  {
+    "id": "137",
+    "title": "Limited-Dependent and Qualitative Variables in Econometrics",
+    "author": "G. S. Maddala",
+    "category": "economics"
   },
   {
     "title": "Macroeconomics",
@@ -707,6 +826,12 @@
     "coverSource": "link.springer.com",
     "id": "070",
     "coverFile": "assets/library-covers/070.jpg"
+  },
+  {
+    "id": "138",
+    "title": "Misspecification Tests in Econometrics",
+    "author": "L. G. Godfrey",
+    "category": "economics"
   },
   {
     "title": "Principles of Microeconomics",
@@ -777,6 +902,12 @@
     "coverFile": "assets/library-covers/077.jpg"
   },
   {
+    "id": "139",
+    "title": "Signature Methods in Finance: An Introduction with Computational Applications",
+    "author": "Christian Bayer, Gonçalo dos Reis, Blanka Horvath, & Harald Oberhauser (Eds.)",
+    "category": "economics"
+  },
+  {
     "title": "Static Demand Theory",
     "author": "Donald Katzner",
     "category": "economics",
@@ -816,6 +947,12 @@
     "coverFile": "assets/library-covers/081.jpg"
   },
   {
+    "id": "140",
+    "title": "The Rational Foundations of Economic Behaviour",
+    "author": "Arrow, Colombatto, Perlman, & Schmidt (Eds.)",
+    "category": "economics"
+  },
+  {
     "title": "The Theory of Monetary Institutions",
     "author": "Lawrence H. White",
     "category": "economics",
@@ -824,6 +961,12 @@
     "coverSource": "Google Books",
     "id": "082",
     "coverFile": "assets/library-covers/082.jpg"
+  },
+  {
+    "id": "141",
+    "title": "The Worldly Philosophers",
+    "author": "Robert L. Heilbroner",
+    "category": "economics"
   },
   {
     "title": "Theory of Games and Economic Behavior",
@@ -928,6 +1071,12 @@
     "coverFile": "assets/library-covers/092.jpg"
   },
   {
+    "id": "142",
+    "title": "Nietzsche: A Very Short Introduction",
+    "author": "Michael Tanner",
+    "category": "philosophy"
+  },
+  {
     "title": "Objective Knowledge",
     "author": "Karl Popper",
     "category": "philosophy",
@@ -936,6 +1085,12 @@
     "coverSource": "www.abebooks.com",
     "id": "093",
     "coverFile": "assets/library-covers/093.jpg"
+  },
+  {
+    "id": "143",
+    "title": "Philosophical Essays",
+    "author": "G. W. Leibniz",
+    "category": "philosophy"
   },
   {
     "title": "Political & Moral Philosophy",
@@ -1029,6 +1184,12 @@
     "coverFile": "assets/library-covers/102.jpg"
   },
   {
+    "id": "144",
+    "title": "War and Religion: A Very Short Introduction",
+    "author": "Jolyon Mitchell & Joshua Rey",
+    "category": "philosophy"
+  },
+  {
     "title": "Why Liberalism Failed",
     "author": "Patrick Deneen",
     "category": "philosophy",
@@ -1087,6 +1248,12 @@
     "coverFile": "assets/library-covers/108.jpg"
   },
   {
+    "id": "145",
+    "title": "GRE Premium Prep, 36th edition",
+    "author": "The Princeton Review",
+    "category": "general"
+  },
+  {
     "title": "Never Let Me Go",
     "author": "Kazuo Ishiguro",
     "category": "general",
@@ -1098,7 +1265,7 @@
     "coverFile": "assets/library-covers/109.jpg"
   },
   {
-    "title": "Parallel Distributed Processing",
+    "title": "Parallel Distributed Processing, Volume 2: Psychological and Biological Models",
     "author": "McClelland & Rumelhart",
     "category": "general",
     "coverUrl": "https://covers.openlibrary.org/b/id/152058-L.jpg?default=false",
@@ -1148,7 +1315,7 @@
     "coverFile": "assets/library-covers/114.jpg"
   },
   {
-    "title": "The Structure of Multimodal Dialogue",
+    "title": "The Structure of Multimodal Dialogue II",
     "author": "Taylor et al.",
     "category": "general",
     "id": "115"
