@@ -1,0 +1,1175 @@
+[
+  {
+    "title": "A Primer of Lebesgue Integration",
+    "author": "H.S. Bear",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=qrYEcHestOwC&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=qrYEcHestOwC",
+    "coverSource": "Google Books",
+    "id": "000",
+    "coverFile": "assets/library-covers/000.jpg"
+  },
+  {
+    "title": "A Treatise on Acoustic Radiation Volume II",
+    "author": "S. Hanish",
+    "category": "math",
+    "id": "001",
+    "catalogNote": "Technical report: cover still to be matched to Volume II.",
+    "coverNote": "Technical report: cover still to be matched to Volume II."
+  },
+  {
+    "title": "Advances in Stochastic Models for Reliability, Quality and Safety",
+    "author": "V.G. Kulkarni",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-1-4612-2234-7",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-1-4612-2234-7",
+    "coverSource": "Springer Nature",
+    "id": "002",
+    "coverFile": "assets/library-covers/002.jpg"
+  },
+  {
+    "title": "All the Math You Missed",
+    "author": "Thomas A. Garrity",
+    "category": "math",
+    "coverUrl": "https://image.ebooks.com/cover/210300784.jpg?height=1000&quality=85&width=664",
+    "sourceUrl": "https://www.ebooks.com/en-us/book/210300784/all-the-math-you-missed/thomas-a-garrity/",
+    "coverSource": "www.ebooks.com",
+    "id": "003",
+    "coverFile": "assets/library-covers/003.jpg"
+  },
+  {
+    "title": "Analysis I",
+    "author": "Terence Tao",
+    "category": "math",
+    "isbn": "9789811017896",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-981-10-1789-6",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-981-10-1789-6",
+    "coverSource": "Springer Nature",
+    "id": "004",
+    "coverFile": "assets/library-covers/004.jpg"
+  },
+  {
+    "title": "An Introduction to Harmonic Analysis",
+    "author": "Yitzhak Katznelson",
+    "category": "math",
+    "coverUrl": "https://assets.cambridge.org/97805218/38290/large_cover/9780521838290i.jpg",
+    "sourceUrl": "https://www.cambridge.org/core/books/an-introduction-to-harmonic-analysis/67C4CE356E7420BA17F3F1337291EF82",
+    "coverSource": "www.cambridge.org",
+    "id": "005",
+    "coverFile": "assets/library-covers/005.jpg"
+  },
+  {
+    "title": "Approximate Reasoning Models",
+    "author": "López de Mántaras",
+    "category": "math",
+    "id": "006",
+    "lookupIsbn": "9780745802787",
+    "sourceUrl": "https://openlibrary.org/works/OL4785480W",
+    "coverSource": "Open Library · matched title and author",
+    "coverFile": "assets/library-covers/006.jpg",
+    "coverUrl": "https://covers.openlibrary.org/b/id/4088504-L.jpg?default=false"
+  },
+  {
+    "title": "Artificial Intelligence and Symbolic Computation",
+    "author": "Buchberger & Campbell (Eds.)",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-540-30210-0",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-540-30210-0",
+    "coverSource": "Springer Nature",
+    "id": "007",
+    "coverFile": "assets/library-covers/007.jpg"
+  },
+  {
+    "title": "Bayesian Nonparametric Data Analysis",
+    "author": "Müller et al.",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-319-18968-0",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-319-18968-0",
+    "coverSource": "link.springer.com",
+    "id": "008",
+    "coverFile": "assets/library-covers/008.jpg"
+  },
+  {
+    "title": "Book of Proof",
+    "author": "Richard Hammack",
+    "category": "math",
+    "coverUrl": "https://covers.openlibrary.org/b/id/10439715-L.jpg?default=false",
+    "sourceUrl": "https://openlibrary.org/works/OL19831934W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "009",
+    "coverFile": "assets/library-covers/009.jpg"
+  },
+  {
+    "title": "Brownian Motion, Martingales, and Stochastic Calculus",
+    "author": "Jean-François Le Gall",
+    "category": "math",
+    "isbn": "9783319310886",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-319-31089-3",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-319-31089-3",
+    "coverSource": "Springer Nature",
+    "id": "010",
+    "coverFile": "assets/library-covers/010.jpg"
+  },
+  {
+    "title": "Chaos, Solitons & Fractals",
+    "author": "M. El Naschie",
+    "category": "math",
+    "id": "011",
+    "catalogNote": "Journal entry: the issue is not specified in the original catalog.",
+    "coverNote": "Journal entry: the issue is not specified in the original catalog."
+  },
+  {
+    "title": "Entropy: A Very Short Introduction",
+    "author": "Binney",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=gGeHEQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=gGeHEQAAQBAJ",
+    "coverSource": "Google Books",
+    "id": "012",
+    "coverFile": "assets/library-covers/012.jpg"
+  },
+  {
+    "title": "Foundations of Point Set Theory",
+    "author": "R.L. Moore",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=DJCKAwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=DJCKAwAAQBAJ",
+    "coverSource": "Google Books",
+    "id": "013",
+    "coverFile": "assets/library-covers/013.jpg"
+  },
+  {
+    "title": "Functional Analysis",
+    "author": "K. Yosida",
+    "category": "math",
+    "coverUrl": "https://image.ebooks.com/cover/1272472.jpg?height=1575&quality=85&width=1050",
+    "sourceUrl": "https://www.ebooks.com/en-us/book/1272472/functional-analysis/k-saku-yosida/",
+    "coverSource": "www.ebooks.com",
+    "id": "014",
+    "coverFile": "assets/library-covers/014.jpg"
+  },
+  {
+    "title": "Functional Analysis, Sobolev Spaces and Partial Differential Equations",
+    "author": "Haim Brezis",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-0-387-70914-7",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-0-387-70914-7",
+    "coverSource": "Springer Nature",
+    "id": "015",
+    "coverFile": "assets/library-covers/015.jpg"
+  },
+  {
+    "title": "Geometry: A Very Short Introduction",
+    "author": "Dunajski",
+    "category": "math",
+    "coverUrl": "https://ak-asset.jarir.com/akeneo-prod/asset/9/6/2/b/962b92e9ac51e1db06cfd273190f03ef6587f59f_609237.jpg",
+    "sourceUrl": "https://www.jarir.com/bh-en/oxford-english-books-609237.html",
+    "coverSource": "www.jarir.com",
+    "id": "016",
+    "coverFile": "assets/library-covers/016.jpg"
+  },
+  {
+    "title": "Introductory Discrete Mathematics",
+    "author": "V.K. Balakrishnan",
+    "category": "math",
+    "coverUrl": "https://oxfordbookstore.com/cdn/shop/files/715wOfG-mfL.jpg?v=1764838799&width=1946",
+    "sourceUrl": "https://oxfordbookstore.com/products/introductory-discrete-mathematics",
+    "coverSource": "oxfordbookstore.com",
+    "id": "017",
+    "coverFile": "assets/library-covers/017.jpg"
+  },
+  {
+    "title": "Linear Algebra Done Right",
+    "author": "Sheldon Axler",
+    "category": "math",
+    "isbn": "9783319110790",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-319-11080-6",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-319-11080-6",
+    "coverSource": "Springer Nature",
+    "id": "018",
+    "coverFile": "assets/library-covers/018.webp"
+  },
+  {
+    "title": "Linear Turning Point Theory",
+    "author": "Wasow",
+    "category": "math",
+    "coverUrl": "https://covers.openlibrary.org/b/id/9340118-L.jpg?default=false",
+    "sourceUrl": "https://openlibrary.org/works/OL20671219W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "019",
+    "coverFile": "assets/library-covers/019.jpg"
+  },
+  {
+    "title": "Locally Convex Spaces",
+    "author": "François Treves",
+    "category": "math",
+    "coverUrl": "https://media.s-bol.com/xypk7j6EW8Pz/Znr0j6/550x834.jpg",
+    "sourceUrl": "https://www.bol.com/nl/nl/p/locally-convex-spaces-and-linear-partial-differential-equations/9200000007020096/",
+    "coverSource": "www.bol.com",
+    "id": "020",
+    "coverFile": "assets/library-covers/020.jpg"
+  },
+  {
+    "title": "Mathematical Analysis: A Very Short Introduction",
+    "author": "Earl",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=2TzBEAAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=2TzBEAAAQBAJ",
+    "coverSource": "Google Books",
+    "id": "021",
+    "coverFile": "assets/library-covers/021.jpg"
+  },
+  {
+    "title": "Mathematical Control Theory of Coupled PDEs",
+    "author": "Irena Lasiecka",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=2C0VM7HpuywC&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=2C0VM7HpuywC",
+    "coverSource": "Google Books",
+    "id": "022",
+    "coverFile": "assets/library-covers/022.jpg"
+  },
+  {
+    "title": "Measure, Integration & Real Analysis",
+    "author": "Sheldon Axler",
+    "category": "math",
+    "isbn": "9783030331436",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-030-33143-6",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-030-33143-6",
+    "coverSource": "Springer Nature",
+    "id": "023",
+    "coverFile": "assets/library-covers/023.jpg"
+  },
+  {
+    "title": "Methods for Solving Systems of Nonlinear Equations",
+    "author": "Werner C. Rheinboldt",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=kekZAQAAIAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=kekZAQAAIAAJ",
+    "coverSource": "Google Books",
+    "id": "024",
+    "coverFile": "assets/library-covers/024.jpg"
+  },
+  {
+    "title": "Model Theory and Its Applications",
+    "author": "Christian Jensen",
+    "category": "math",
+    "id": "025",
+    "catalogNote": "Catalog author/title combination needs confirmation before assigning a cover.",
+    "coverNote": "Catalog author/title combination needs confirmation before assigning a cover."
+  },
+  {
+    "title": "Multidimensional Diffusion Processes",
+    "author": "Stroock & Varadhan",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-540-28999-9",
+    "sourceUrl": "https://link.springer.com/book/10.1007/3-540-28999-2",
+    "coverSource": "link.springer.com",
+    "id": "026",
+    "coverFile": "assets/library-covers/026.jpg"
+  },
+  {
+    "title": "Noisy Optimization with Evolution Strategies",
+    "author": "Arnold",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-1-4615-1105-2",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-1-4615-1105-2",
+    "coverSource": "Springer Nature",
+    "id": "027",
+    "coverFile": "assets/library-covers/027.jpg"
+  },
+  {
+    "title": "On Formally Undecidable Propositions",
+    "author": "Kurt Gödel",
+    "category": "math",
+    "coverUrl": "https://pictures.abebooks.com/inventory/32140815454.jpg",
+    "sourceUrl": "https://www.abebooks.com/first-edition/Formally-Undecidable-Propositions-Principia-Mathematica-Related/32140815454/bd",
+    "coverSource": "www.abebooks.com",
+    "id": "028",
+    "coverFile": "assets/library-covers/028.jpg"
+  },
+  {
+    "title": "Permutation Methods: A Distance Function Approach",
+    "author": "Mielke & Berry",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-1-4757-3449-2",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-1-4757-3449-2",
+    "coverSource": "Springer Nature",
+    "id": "029",
+    "coverFile": "assets/library-covers/029.jpg"
+  },
+  {
+    "title": "Probabilistic Theory of Mean Field Games (Vol I & II)",
+    "author": "Carmona & Delarue",
+    "category": "math",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/58/25/78/58257848-b163-8be5-ded4-9c1a11bc294d/cover.jpg/1200x1200wz.jpg",
+    "sourceUrl": "https://books.apple.com/us/book/probabilistic-theory-of-mean-field-games/id1318724799?l=zh",
+    "coverSource": "books.apple.com",
+    "id": "030",
+    "coverNote": "Combined entry for volumes I and II; the displayed artwork is volume I.",
+    "coverFile": "assets/library-covers/030.jpg"
+  },
+  {
+    "title": "Probability Theory: A Comprehensive Course",
+    "author": "Achim Klenke",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-030-56402-5",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-030-56402-5",
+    "coverSource": "Springer Nature",
+    "id": "031",
+    "coverFile": "assets/library-covers/031.jpg"
+  },
+  {
+    "title": "Problem-Solving Through Problems",
+    "author": "Loren C. Larson",
+    "category": "math",
+    "coverUrl": "https://covers.openlibrary.org/b/id/245813-L.jpg?default=false",
+    "sourceUrl": "https://openlibrary.org/works/OL5910261W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "032",
+    "coverFile": "assets/library-covers/032.jpg"
+  },
+  {
+    "title": "Real Mathematical Analysis",
+    "author": "Charles Chapman Pugh",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-319-17771-7",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-319-17771-7",
+    "coverSource": "Springer Nature",
+    "id": "033",
+    "coverFile": "assets/library-covers/033.jpg"
+  },
+  {
+    "title": "Semi-Groups of Operators and Approximation",
+    "author": "Butzer & Berens",
+    "category": "math",
+    "coverUrl": "https://pictures.abebooks.com/inventory/32109269135.jpg",
+    "sourceUrl": "https://www.abebooks.com/first-edition/Semi-Groups-Operators-Approximation-Butzer-Paul-Berens/32109269135/bd",
+    "coverSource": "www.abebooks.com",
+    "id": "034",
+    "coverFile": "assets/library-covers/034.jpg"
+  },
+  {
+    "title": "Sequential Analysis",
+    "author": "Abraham Wald",
+    "category": "math",
+    "coverUrl": "https://pictures.abebooks.com/inventory/44881730.jpg",
+    "sourceUrl": "https://www.abebooks.com/first-edition/Sequential-Analysis-Wald-Abraham-New-York/44881730/bd",
+    "coverSource": "www.abebooks.com",
+    "id": "035",
+    "coverFile": "assets/library-covers/035.jpg"
+  },
+  {
+    "title": "Series of Irregular Observations",
+    "author": "Azencott & Dacunha-Castelle",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=P2YCvL7U-zQC&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=P2YCvL7U-zQC",
+    "coverSource": "Google Books",
+    "id": "036",
+    "coverFile": "assets/library-covers/036.jpg"
+  },
+  {
+    "title": "Spectral Analysis and Time Series",
+    "author": "M.B. Priestley",
+    "category": "math",
+    "sourceUrl": "https://openlibrary.org/isbn/0125649215",
+    "coverSource": "Open Library ISBN cover",
+    "id": "037",
+    "coverAuditNote": "Rejected downloaded placeholder or interior page; replacement required.",
+    "lookupIsbn": "0125649215",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/0125649215-L.jpg?default=false"
+  },
+  {
+    "title": "Statistical Inference",
+    "author": "Casella & Berger",
+    "category": "math",
+    "coverUrl": "https://image.ebooks.com/cover/211331732.jpg",
+    "sourceUrl": "https://www.ebooks.com/en-us/book/211331732/statistical-inference/george-casella/",
+    "coverSource": "www.ebooks.com",
+    "id": "038",
+    "coverFile": "assets/library-covers/038.jpg"
+  },
+  {
+    "title": "Statistics of Random Processes II: Applications",
+    "author": "Liptser & Shiryaev",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-662-10028-8",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-662-10028-8",
+    "coverSource": "link.springer.com",
+    "id": "039",
+    "coverFile": "assets/library-covers/039.jpg"
+  },
+  {
+    "title": "Stochastic Differential Equations",
+    "author": "Bernt Øksendal",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-642-14394-6",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-642-14394-6",
+    "coverSource": "Springer Nature",
+    "id": "040",
+    "coverFile": "assets/library-covers/040.jpg"
+  },
+  {
+    "title": "Stochastic Integrals",
+    "author": "McKean",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=PJ_iBQAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=PJ_iBQAAQBAJ",
+    "coverSource": "Google Books",
+    "id": "041",
+    "coverFile": "assets/library-covers/041.jpg"
+  },
+  {
+    "title": "Stochastic Storage Processes",
+    "author": "N.U. Prabhu",
+    "category": "math",
+    "coverUrl": "https://media.springernature.com/w158/springer-static/cover/book/978-1-4612-1742-8.jpg?as=webp",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-1-4612-1742-8",
+    "coverSource": "link.springer.com",
+    "id": "042",
+    "coverFile": "assets/library-covers/042.jpg"
+  },
+  {
+    "title": "The Lyapunov Matrix Equation in System Stability and Control",
+    "author": "Gajic & Qureshi",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=IZUnKyO7jBwC&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=IZUnKyO7jBwC",
+    "coverSource": "Google Books",
+    "id": "043",
+    "coverFile": "assets/library-covers/043.jpg"
+  },
+  {
+    "title": "The Real Numbers",
+    "author": "John Stillwell",
+    "category": "math",
+    "coverUrl": "https://covers.openlibrary.org/b/id/10104104-L.jpg?default=false",
+    "sourceUrl": "https://openlibrary.org/works/OL20805413W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "044",
+    "coverFile": "assets/library-covers/044.jpg"
+  },
+  {
+    "title": "The Theory of Strict Convexity, Best Approximation and Fixed Points",
+    "author": "Meenu Sharma",
+    "category": "math",
+    "id": "045",
+    "lookupIsbn": "9781482856491"
+  },
+  {
+    "title": "The Volume of Convex Bodies and Banach Space Geometry",
+    "author": "Pisier",
+    "category": "math",
+    "coverUrl": "https://covers.openlibrary.org/b/id/352918-L.jpg?default=false",
+    "sourceUrl": "https://openlibrary.org/works/OL2291080W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "046",
+    "coverFile": "assets/library-covers/046.jpg"
+  },
+  {
+    "title": "Theory and Examples of Point-Set Topology",
+    "author": "John Greever",
+    "category": "math",
+    "id": "047",
+    "lookupIsbn": "9780818549755",
+    "sourceUrl": "https://openlibrary.org/works/OL7401618W",
+    "coverSource": "Open Library · matched title and author",
+    "coverFile": "assets/library-covers/047.jpg",
+    "coverUrl": "https://covers.openlibrary.org/b/id/10084985-L.jpg?default=false"
+  },
+  {
+    "title": "Topology and Borel Structure",
+    "author": "Christensen",
+    "category": "math",
+    "coverUrl": "https://books.google.com/books/content?id=ZWva4yG-_V0C&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=ZWva4yG-_V0C",
+    "coverSource": "Google Books",
+    "id": "048",
+    "coverFile": "assets/library-covers/048.jpg"
+  },
+  {
+    "title": "Universal Estimation of Information Measures for Analog Sources",
+    "author": "Qing Wang et al.",
+    "category": "math",
+    "id": "049",
+    "lookupIsbn": "9781601982308"
+  },
+  {
+    "title": "A Benchmark Approach to Quantitative Finance",
+    "author": "Platen & Heath",
+    "category": "economics",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Publication/v4/fd/e5/d7/fde5d76b-b8c8-3c39-b6c7-4c69c27254eb/9783540478560.jpg/1200x1200wz.jpg",
+    "sourceUrl": "https://books.apple.com/us/book/a-benchmark-approach-to-quantitative-finance/id518189988",
+    "coverSource": "books.apple.com",
+    "id": "050",
+    "coverFile": "assets/library-covers/050.jpg"
+  },
+  {
+    "title": "Competitive Agents in Certain and Uncertain Markets",
+    "author": "Robert Chambers",
+    "category": "economics",
+    "id": "051",
+    "lookupIsbn": "9780190063016"
+  },
+  {
+    "title": "Computation and Complexity in Economic Behavior and Organization",
+    "author": "Mount & Reiter",
+    "category": "economics",
+    "coverUrl": "https://assets.cambridge.org/97805218/00563/large_cover/9780521800563i.jpg",
+    "sourceUrl": "https://www.cambridge.org/9780521800563",
+    "coverSource": "Cambridge University Press",
+    "id": "052",
+    "coverFile": "assets/library-covers/052.jpg"
+  },
+  {
+    "title": "Computer Simulations of Voting Behavior",
+    "author": "Shaffer",
+    "category": "economics",
+    "id": "053",
+    "lookupIsbn": "0195015215",
+    "sourceUrl": "https://openlibrary.org/works/OL1897870W",
+    "coverSource": "Open Library · matched title and author",
+    "coverFile": "assets/library-covers/053.jpg",
+    "coverUrl": "https://covers.openlibrary.org/b/id/9762876-L.jpg?default=false"
+  },
+  {
+    "title": "Decision Information",
+    "author": "Tsokos & Thrall",
+    "category": "economics",
+    "id": "054",
+    "lookupIsbn": "9780127022505",
+    "sourceUrl": "https://openlibrary.org/works/OL6565995W",
+    "coverSource": "Open Library · matched title and author",
+    "coverFile": "assets/library-covers/054.jpg",
+    "coverUrl": "https://covers.openlibrary.org/b/id/12163951-L.jpg?default=false"
+  },
+  {
+    "title": "Decision Space",
+    "author": "Paul Weirich",
+    "category": "economics",
+    "coverUrl": "https://assets.cambridge.org/97805218/00099/large_cover/9780521800099i.jpg",
+    "sourceUrl": "https://www.cambridge.org/9780521800099",
+    "coverSource": "Cambridge University Press",
+    "id": "055",
+    "coverFile": "assets/library-covers/055.jpg"
+  },
+  {
+    "title": "Dynamic Optimization: The Calculus of Variations and Optimal Control in Economics and Management",
+    "author": "Kamien & Schwartz",
+    "category": "economics",
+    "coverUrl": "https://imgv2-1-f.scribdassets.com/img/document/315741518/original/da632a36fb/1?v=1",
+    "sourceUrl": "https://www.scribd.com/doc/315741518/Dynaminc-Optimization",
+    "coverSource": "www.scribd.com",
+    "id": "056",
+    "coverFile": "assets/library-covers/056.jpg"
+  },
+  {
+    "title": "Econometric Analysis",
+    "author": "William H. Greene",
+    "category": "economics",
+    "coverUrl": "https://www.stata.com/bookstore/bi/ea8-front.png",
+    "sourceUrl": "https://www.stata.com/bookstore/econometric-analysis/",
+    "coverSource": "www.stata.com",
+    "id": "057",
+    "coverFile": "assets/library-covers/057.jpg"
+  },
+  {
+    "title": "Economic Growth and Development",
+    "author": "Sibani Das et al.",
+    "category": "economics",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-031-59728-2",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-031-59728-2",
+    "coverSource": "link.springer.com",
+    "id": "058",
+    "coverFile": "assets/library-covers/058.jpg"
+  },
+  {
+    "title": "Economic Organizations as Games",
+    "author": "Binmore & Dasgupta",
+    "category": "economics",
+    "id": "059",
+    "lookupIsbn": "9780631142553",
+    "sourceUrl": "https://openlibrary.org/works/OL19184259W",
+    "coverSource": "Open Library · matched title and author",
+    "coverFile": "assets/library-covers/059.jpg",
+    "coverUrl": "https://covers.openlibrary.org/b/id/4167588-L.jpg?default=false"
+  },
+  {
+    "title": "Economic Theory and Exhaustible Resources",
+    "author": "Dasgupta & Heal",
+    "category": "economics",
+    "coverUrl": "https://assets.cambridge.org/97805212/97615/large_cover/9780521297615i.jpg",
+    "sourceUrl": "https://www.cambridge.org/9780521297615",
+    "coverSource": "Cambridge University Press",
+    "id": "060"
+  },
+  {
+    "title": "Equilibrium Analysis",
+    "author": "Hildenbrand & Kirman",
+    "category": "economics",
+    "coverUrl": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1564233275i/1501366.jpg",
+    "sourceUrl": "https://www.goodreads.com/book/show/1501366.Equilibrium_Analysis",
+    "coverSource": "www.goodreads.com",
+    "id": "061",
+    "coverFile": "assets/library-covers/061.jpg"
+  },
+  {
+    "title": "Existence and Optimality of Competitive Equilibria",
+    "author": "Aliprantis et al.",
+    "category": "economics",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-642-61521-4",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-642-61521-4",
+    "coverSource": "Springer Nature",
+    "id": "062"
+  },
+  {
+    "title": "Forecasting the Health of Elderly Populations",
+    "author": "Manton, Singer, & Suzman (Eds.)",
+    "category": "economics",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-1-4613-9332-0",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-1-4613-9332-0",
+    "coverSource": "link.springer.com",
+    "id": "063"
+  },
+  {
+    "title": "Game Theory",
+    "author": "Guillermo Owen",
+    "category": "economics",
+    "sourceUrl": "https://openlibrary.org/isbn/9781781905074",
+    "coverSource": "Open Library ISBN cover",
+    "id": "064",
+    "coverAuditNote": "Rejected downloaded placeholder or interior page; replacement required.",
+    "lookupIsbn": "9781781905074",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781781905074-L.jpg?default=false",
+    "coverFile": "assets/library-covers/064.jpg"
+  },
+  {
+    "title": "Global Rebalancing",
+    "author": "Faruqee & Srinivasan",
+    "category": "economics",
+    "id": "065",
+    "lookupIsbn": "9781475573664"
+  },
+  {
+    "title": "International Economics",
+    "author": "Thomas Pugel",
+    "category": "economics",
+    "sourceUrl": "https://openlibrary.org/works/OL5853478W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "066",
+    "coverAuditNote": "Rejected downloaded placeholder or interior page; replacement required.",
+    "lookupIsbn": "9780071240604",
+    "coverUrl": "https://covers.openlibrary.org/b/id/66111-L.jpg?default=false",
+    "coverFile": "assets/library-covers/066.jpg"
+  },
+  {
+    "title": "Introduction to Dynamic Economic Models",
+    "author": "Ferguson & Lim",
+    "category": "economics",
+    "sourceUrl": "https://openlibrary.org/isbn/9780719049965",
+    "coverSource": "Open Library ISBN cover",
+    "id": "067",
+    "coverAuditNote": "Rejected downloaded placeholder or interior page; replacement required.",
+    "lookupIsbn": "9780719049965",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780719049965-L.jpg?default=false",
+    "coverFile": "assets/library-covers/067.jpg"
+  },
+  {
+    "title": "Learning to Become Rational",
+    "author": "Michael Zenner",
+    "category": "economics",
+    "id": "068",
+    "lookupIsbn": "9783540612797",
+    "lookupAuthor": "Markus Zenner",
+    "coverNote": "The publisher credits Markus Zenner; the original catalog lists Michael Zenner.",
+    "sourceUrl": "http://openlibrary.org/books/OL981962M/Learning_to_become_rational",
+    "coverSource": "Open Library · bibliographically matched ISBN",
+    "coverFile": "assets/library-covers/068.jpg",
+    "coverUrl": "https://covers.openlibrary.org/b/id/3850140-L.jpg"
+  },
+  {
+    "title": "Macroeconomics",
+    "author": "N. Gregory Mankiw",
+    "category": "economics",
+    "coverUrl": "https://s2.studylib.net/store/data/028150609_1-a7c6975e8525135f33a81d58b720add2.png",
+    "sourceUrl": "https://studylib.net/doc/28150609/mankiw-macroeconomics-12th-edition",
+    "coverSource": "studylib.net",
+    "id": "069",
+    "coverFile": "assets/library-covers/069.jpg"
+  },
+  {
+    "title": "Mean Field Games",
+    "author": "Yves Achdou et al.",
+    "category": "economics",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-030-59837-2",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-030-59837-2",
+    "coverSource": "link.springer.com",
+    "id": "070",
+    "coverFile": "assets/library-covers/070.jpg"
+  },
+  {
+    "title": "Principles of Microeconomics",
+    "author": "Dirk Mateer & Lee Coppock",
+    "category": "economics",
+    "coverUrl": "https://i.ebayimg.com/images/g/FqEAAeSwrL5pnLrz/s-l1600.jpg",
+    "sourceUrl": "https://www.ebay.com/itm/137065412075",
+    "coverSource": "www.ebay.com",
+    "id": "071",
+    "coverFile": "assets/library-covers/071.jpg"
+  },
+  {
+    "title": "Principles and Practice of Constraint Programming",
+    "author": "Stuckey (Ed.)",
+    "category": "economics",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-540-85958-1",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-540-85958-1",
+    "coverSource": "Springer Nature",
+    "id": "072"
+  },
+  {
+    "title": "Principles of Political Economy",
+    "author": "John Stuart Mill",
+    "category": "economics",
+    "coverUrl": "https://assets.finbold.com/uploads/2024/11/principles-of-political-economy.jpg",
+    "sourceUrl": "https://finbold.com/guide/10-best-political-economy-books/",
+    "coverSource": "finbold.com",
+    "id": "073",
+    "coverFile": "assets/library-covers/073.jpg"
+  },
+  {
+    "title": "Quiet Politics and Business Power",
+    "author": "Pepper Culpepper",
+    "category": "economics",
+    "isbn": "9780521118590",
+    "coverUrl": "https://assets.cambridge.org/97805211/34132/large_cover/9780521134132i.jpg",
+    "sourceUrl": "https://www.cambridge.org/core/books/quiet-politics-and-business-power/56127E2EE022EBA207A337E49BFD16B5",
+    "coverSource": "Cambridge University Press",
+    "id": "074",
+    "coverFile": "assets/library-covers/074.jpg"
+  },
+  {
+    "title": "Rationality and Equilibrium",
+    "author": "Aliprantis et al.",
+    "category": "economics",
+    "coverUrl": "https://media.springernature.com/full/springer-static/cover-hires/book/978-3-540-29578-5",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-540-29578-5",
+    "coverSource": "Springer Nature",
+    "id": "075"
+  },
+  {
+    "title": "Rethinking Bank Regulation",
+    "author": "James Barth et al.",
+    "category": "economics",
+    "coverUrl": "https://prodimage.images-bn.com/pimages/9780521709309_p0_v2_s600x595.jpg",
+    "sourceUrl": "https://www.barnesandnoble.com/w/rethinking-bank-regulation-james-r-barth/1100938499",
+    "coverSource": "www.barnesandnoble.com",
+    "id": "076"
+  },
+  {
+    "title": "Security Analysis",
+    "author": "Benjamin Graham & David Dodd",
+    "category": "economics",
+    "coverUrl": "https://cdn.shopify.com/s/files/1/0674/5433/7265/files/9780071642934_p0.jpg?v=1765832494",
+    "sourceUrl": "https://www.barnesandnoble.com/w/security-analysis-sixth-edition-benjamin-graham/1120441106",
+    "coverSource": "www.barnesandnoble.com",
+    "id": "077",
+    "coverFile": "assets/library-covers/077.jpg"
+  },
+  {
+    "title": "Static Demand Theory",
+    "author": "Donald Katzner",
+    "category": "economics",
+    "id": "078",
+    "sourceUrl": "https://openlibrary.org/works/OL2002426W",
+    "coverSource": "Open Library · matched title and author",
+    "coverFile": "assets/library-covers/078.jpg",
+    "coverUrl": "https://covers.openlibrary.org/b/id/9576528-L.jpg?default=false"
+  },
+  {
+    "title": "Stochastic Inventory Theory",
+    "author": "Porteus",
+    "category": "economics",
+    "coverUrl": "https://target.scene7.com/is/image/Target/GUEST_45167f61-433f-43bc-8025-43791e043bc7",
+    "sourceUrl": "https://www.target.com/p/-/A-83595254",
+    "coverSource": "www.target.com",
+    "id": "079"
+  },
+  {
+    "title": "Stochastic Optimal Control & the U.S. Financial Debt Crisis",
+    "author": "Jerome Stein",
+    "category": "economics",
+    "coverUrl": "https://media.springernature.com/w158/springer-static/cover/book/978-1-4614-3079-7.jpg?as=webp",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-1-4614-3079-7",
+    "coverSource": "link.springer.com",
+    "id": "080",
+    "coverFile": "assets/library-covers/080.jpg"
+  },
+  {
+    "title": "The Econometric Analysis of Transition Data",
+    "author": "Lancaster",
+    "category": "economics",
+    "coverUrl": "https://assets.cambridge.org/97805214/37899/large_cover/9780521437899i.jpg",
+    "sourceUrl": "https://www.cambridge.org/9780521437899",
+    "coverSource": "Cambridge University Press",
+    "id": "081",
+    "coverFile": "assets/library-covers/081.jpg"
+  },
+  {
+    "title": "The Theory of Monetary Institutions",
+    "author": "Lawrence H. White",
+    "category": "economics",
+    "coverUrl": "https://books.google.com/books/content?id=lNntOzOEH8EC&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=lNntOzOEH8EC",
+    "coverSource": "Google Books",
+    "id": "082",
+    "coverFile": "assets/library-covers/082.jpg"
+  },
+  {
+    "title": "Theory of Games and Economic Behavior",
+    "author": "von Neumann & Morgenstern",
+    "category": "economics",
+    "coverUrl": "https://sothebys-com.brightspotcdn.com/dims4/default/56804c9/2147483647/strip/true/crop/1545x2000%2B0%2B0/resize/2880x3730%21/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fdotcom%2Fb8%2F6f%2Fd7%2Fcea4e8359e8bd80d64d735bdac66a433bba6ebedc100577b8bb703099e%2F007l18409-9r2jr.jpg",
+    "sourceUrl": "https://www.sothebys.com/en/auctions/ecatalogue/2018/the-library-of-erwin-tomash-l18409/lot.936.html",
+    "coverSource": "www.sothebys.com",
+    "id": "083",
+    "coverFile": "assets/library-covers/083.jpg"
+  },
+  {
+    "title": "Trading Volatility",
+    "author": "Colin Bennett",
+    "category": "economics",
+    "coverUrl": "https://imgv2-2-f.scribdassets.com/img/document/365076777/original/f771338bc2/1?v=1",
+    "sourceUrl": "https://www.scribd.com/document/365076777/Trading-Volatility-pdf",
+    "coverSource": "www.scribd.com",
+    "id": "084",
+    "coverFile": "assets/library-covers/084.jpg"
+  },
+  {
+    "title": "Anti-Education",
+    "author": "Friedrich Nietzsche",
+    "category": "philosophy",
+    "coverUrl": "https://books.google.com/books/content?id=7mvXCwAAQBAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+    "sourceUrl": "https://books.google.com/books?id=7mvXCwAAQBAJ",
+    "coverSource": "Google Books",
+    "id": "085",
+    "coverFile": "assets/library-covers/085.jpg"
+  },
+  {
+    "title": "Community Power & Political Theory",
+    "author": "Nelson Polsby",
+    "category": "philosophy",
+    "id": "086",
+    "lookupIsbn": "9780300025286",
+    "sourceUrl": "http://openlibrary.org/books/OL4418794M/Community_power_and_political_theory",
+    "coverSource": "Open Library · bibliographically matched ISBN",
+    "coverFile": "assets/library-covers/086.jpg",
+    "coverUrl": "https://covers.openlibrary.org/b/id/7230794-L.jpg"
+  },
+  {
+    "title": "Comparative Political Economy",
+    "author": "Ben Clift",
+    "category": "philosophy",
+    "coverUrl": "https://covers.openlibrary.org/b/id/9349492-L.jpg?default=false",
+    "sourceUrl": "https://openlibrary.org/works/OL20678646W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "087",
+    "coverFile": "assets/library-covers/087.jpg"
+  },
+  {
+    "title": "Counterrevolution",
+    "author": "Melinda Cooper",
+    "category": "philosophy",
+    "coverUrl": "https://d1bhrzsl1u22eu.cloudfront.net/api/file/CFUP2ootSqpr5OHjiUju/convert?compress=true&fit=clip&h=&quality=75&w=1196",
+    "sourceUrl": "https://www.zonebooks.org/books/154-counterrevolution-extravagance-and-austerity-in-public-finance",
+    "coverSource": "www.zonebooks.org",
+    "id": "088",
+    "coverFile": "assets/library-covers/088.jpg"
+  },
+  {
+    "title": "Critique of Pure Reason",
+    "author": "Immanuel Kant",
+    "category": "philosophy",
+    "isbn": "9780521657297",
+    "coverUrl": "https://assets.cambridge.org/97805216/57297/large_cover/9780521657297i.jpg",
+    "sourceUrl": "https://www.cambridge.org/9780521657297",
+    "coverSource": "Cambridge University Press",
+    "id": "089",
+    "coverFile": "assets/library-covers/089.jpg"
+  },
+  {
+    "title": "Democracy in America",
+    "author": "Alexis de Tocqueville",
+    "category": "philosophy",
+    "coverUrl": "https://press.uchicago.edu/.imaging/mte/ucp/medium/dam/ucp/books/jacket/978/02/26/80/9780226805368.jpg/jcr%3Acontent/9780226805368.jpg",
+    "sourceUrl": "https://press.uchicago.edu/ucp/books/book/chicago/D/bo3612682.html",
+    "coverSource": "press.uchicago.edu",
+    "id": "090",
+    "coverFile": "assets/library-covers/090.jpg"
+  },
+  {
+    "title": "For Love of Country?",
+    "author": "Martha Nussbaum",
+    "category": "philosophy",
+    "coverUrl": "https://images4.penguinrandomhouse.com/smedia/9780807043295",
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/206268/for-love-of-country-by-martha-nussbaum/",
+    "coverSource": "www.penguinrandomhouse.com",
+    "id": "091",
+    "coverFile": "assets/library-covers/091.jpg"
+  },
+  {
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "category": "philosophy",
+    "coverUrl": "https://readersworlduae.com/cdn/shop/files/4_9db983e7-9012-4788-a5f8-9c2f6b789db9_800x.png?v=1755952344",
+    "sourceUrl": "https://readersworlduae.com/products/meditations-by-marcus-aurelius",
+    "coverSource": "readersworlduae.com",
+    "id": "092",
+    "coverFile": "assets/library-covers/092.jpg"
+  },
+  {
+    "title": "Objective Knowledge",
+    "author": "Karl Popper",
+    "category": "philosophy",
+    "coverUrl": "https://pictures.abebooks.com/inventory/32380746622.jpg",
+    "sourceUrl": "https://www.abebooks.com/first-edition/OBJECTIVE-KNOWLEDGE-Evolutionary-Approach-POPPER-Karl/32380746622/bd",
+    "coverSource": "www.abebooks.com",
+    "id": "093",
+    "coverFile": "assets/library-covers/093.jpg"
+  },
+  {
+    "title": "Political & Moral Philosophy",
+    "author": "Steven M. Cahn",
+    "category": "philosophy",
+    "coverUrl": "https://i.ebayimg.com/images/g/D9wAAOSw3rZnJbEp/s-l1200.jpg",
+    "sourceUrl": "https://www.ebay.com/itm/256698874487",
+    "coverSource": "www.ebay.com",
+    "id": "094",
+    "coverFile": "assets/library-covers/094.jpg"
+  },
+  {
+    "title": "Prolegomena to Any Future Metaphysics",
+    "author": "Immanuel Kant",
+    "category": "philosophy",
+    "coverUrl": "https://www.eurekaedition.com/cdn/shop/files/1DD28500-1A72-4483-92B8-C81FA30BD34D.jpg?v=1751124471",
+    "sourceUrl": "https://www.eurekaedition.com/products/prolegomena-to-any-future-metaphysics-immanuel-kant",
+    "coverSource": "www.eurekaedition.com",
+    "id": "095",
+    "coverFile": "assets/library-covers/095.jpg"
+  },
+  {
+    "title": "State and Revolution",
+    "author": "Vladimir Lenin",
+    "category": "philosophy",
+    "coverUrl": "https://covers.openlibrary.org/b/id/12727116-L.jpg?default=false",
+    "sourceUrl": "https://openlibrary.org/works/OL301143W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "096",
+    "coverFile": "assets/library-covers/096.jpg"
+  },
+  {
+    "title": "The Age of Absolutism",
+    "author": "Max Beloff",
+    "category": "philosophy",
+    "coverUrl": "https://www.publishinghistory.com/images01/age-absolutism-hutchinson-university-library-pbk.jpg",
+    "sourceUrl": "https://www.publishinghistory.com/hutchinson-university-library.html",
+    "coverSource": "www.publishinghistory.com",
+    "id": "097",
+    "coverFile": "assets/library-covers/097.jpg"
+  },
+  {
+    "title": "The Fourth Turning",
+    "author": "Strauss & Howe",
+    "category": "philosophy",
+    "coverUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1685651696i/670089.jpg",
+    "sourceUrl": "https://www.goodreads.com/book/show/670089.The_Fourth_Turning",
+    "coverSource": "www.goodreads.com",
+    "id": "098",
+    "coverFile": "assets/library-covers/098.jpg"
+  },
+  {
+    "title": "The Hellenic Philosophers (Vol I & II)",
+    "author": "Long & Sedley",
+    "category": "philosophy",
+    "coverUrl": "https://i5.walmartimages.com/seo/Hellenistic-Philosophers-Hellenistic-Philosophers-Volume-1-Translations-Principal-Sources-Philosophical-Commentary-Book-1-Paperback-9780521275569_51632197-f3be-4252-8e18-bf9daea45139.8a701003c2df2be54cf19300616132ef.jpeg",
+    "sourceUrl": "https://www.walmart.com/ip/415460",
+    "coverSource": "www.walmart.com",
+    "id": "099",
+    "coverNote": "Combined entry for volumes I and II of The Hellenistic Philosophers; the displayed artwork is volume I."
+  },
+  {
+    "title": "The Myth of Sisyphus",
+    "author": "Albert Camus",
+    "category": "philosophy",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Publication118/v4/4d/0a/c4/4d0ac48c-a29d-b27c-5585-637b697fb67e/9780525567004.jpg/1200x1200wz.jpg",
+    "sourceUrl": "https://books.apple.com/us/book/the-myth-of-sisyphus/id1437089899",
+    "coverSource": "books.apple.com",
+    "id": "100",
+    "coverFile": "assets/library-covers/100.jpg"
+  },
+  {
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "category": "philosophy",
+    "isbn": "9780679720201",
+    "coverUrl": "https://d3525k1ryd2155.cloudfront.net/h/780/091/1735091780.0.l.jpg",
+    "sourceUrl": "https://biblio.co.uk/9780679720201",
+    "coverSource": "Biblio / Vintage paperback",
+    "id": "101",
+    "coverFile": "assets/library-covers/101.jpg"
+  },
+  {
+    "title": "The Upswing",
+    "author": "Robert Putnam",
+    "category": "philosophy",
+    "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Publication125/v4/7d/3d/b0/7d3db02b-f103-5a52-bea5-8abd7212f83c/9781982129163.jpg/1200x1200wz.jpg",
+    "sourceUrl": "https://books.apple.com/us/book/the-upswing/id1469995758",
+    "coverSource": "books.apple.com",
+    "id": "102",
+    "coverFile": "assets/library-covers/102.jpg"
+  },
+  {
+    "title": "Why Liberalism Failed",
+    "author": "Patrick Deneen",
+    "category": "philosophy",
+    "coverUrl": "https://yale-university-press-uk.imgix.net/covers/9780300240023.jpg",
+    "sourceUrl": "https://yalebooks.co.uk/book/9780300240023/why-liberalism-failed/",
+    "coverSource": "yalebooks.co.uk",
+    "id": "103",
+    "coverFile": "assets/library-covers/103.jpg"
+  },
+  {
+    "title": "Zoopolis",
+    "author": "Donaldson & Kymlicka",
+    "category": "philosophy",
+    "coverUrl": "https://i.ebayimg.com/images/g/0HQAAOxyg7xSX6WZ/s-l640.jpg",
+    "sourceUrl": "https://www.ebay.com/itm/236266931183",
+    "coverSource": "www.ebay.com",
+    "id": "104",
+    "coverFile": "assets/library-covers/104.jpg"
+  },
+  {
+    "title": "A Very Short Introduction Series (Banking, Economics, etc.)",
+    "author": "Oxford",
+    "category": "general",
+    "id": "105",
+    "catalogNote": "Series entry: individual volumes are not specified in the original catalog.",
+    "coverNote": "Series entry: individual volumes are not specified in the original catalog."
+  },
+  {
+    "title": "Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "category": "general",
+    "coverUrl": "https://anylang.net/sites/default/files/covers/adventures-huckleberry-finn-tom-sawyers-comrade.jpg",
+    "sourceUrl": "https://anylang.net/es/books/en/las-aventuras-de-huckleberry-finn-el-companero-de-tom-sawyer",
+    "coverSource": "anylang.net",
+    "id": "106",
+    "coverFile": "assets/library-covers/106.jpg"
+  },
+  {
+    "title": "Bartleby and Benito Cereno",
+    "author": "Herman Melville",
+    "category": "general",
+    "coverUrl": "https://target.scene7.com/is/image/Target/GUEST_5304eda9-dbb2-4587-aa66-6ed4e88988b2",
+    "sourceUrl": "https://www.target.com/p/-/A-90028210",
+    "coverSource": "www.target.com",
+    "id": "107",
+    "coverFile": "assets/library-covers/107.jpg"
+  },
+  {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "category": "general",
+    "coverUrl": "https://www.knjizare-vulkan.rs/files/watermark/files/images/slike_proizvoda/thumbs_w/400544_w_1200_1200px.jpg",
+    "sourceUrl": "https://www.knjizare-vulkan.rs/classics/274444-crime-and-punishment",
+    "coverSource": "www.knjizare-vulkan.rs",
+    "id": "108",
+    "coverFile": "assets/library-covers/108.jpg"
+  },
+  {
+    "title": "Never Let Me Go",
+    "author": "Kazuo Ishiguro",
+    "category": "general",
+    "isbn": "9781400078776",
+    "coverUrl": "https://images.penguinrandomhouse.com/cover/9781400078776",
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/",
+    "coverSource": "Penguin Random House",
+    "id": "109",
+    "coverFile": "assets/library-covers/109.jpg"
+  },
+  {
+    "title": "Parallel Distributed Processing",
+    "author": "McClelland & Rumelhart",
+    "category": "general",
+    "coverUrl": "https://covers.openlibrary.org/b/id/152058-L.jpg?default=false",
+    "sourceUrl": "https://openlibrary.org/works/OL17737635W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "110",
+    "coverFile": "assets/library-covers/110.jpg"
+  },
+  {
+    "title": "Siddhartha",
+    "author": "Hermann Hesse",
+    "category": "general",
+    "coverUrl": "https://cdn.shopify.com/s/files/1/0601/0883/2974/files/9789815144987_a.png?v=1702437859",
+    "sourceUrl": "https://www.bookxcess.com/products/siddhartha-9789815144987?srsltid=AfmBOooFJwXd7B5Mr7CJIuEaAidCkEJ7VOtEjCulpHuVl7gf2DifmgHw",
+    "coverSource": "www.bookxcess.com",
+    "id": "111",
+    "coverFile": "assets/library-covers/111.jpg"
+  },
+  {
+    "title": "The Body Keeps the Score",
+    "author": "Bessel van der Kolk",
+    "category": "general",
+    "coverUrl": "https://i5.walmartimages.com/seo/The-Body-Keeps-the-Score-Brain-Mind-and-Body-in-the-Healing-of-Trauma-Paperback-9780143127741_3404054d-92cd-4c4d-a6b9-b4336073fda1.14bd7b2ea9f3db14f504e58f9d2ee5eb.jpeg?odnBg=FFFFFF&odnHeight=2000&odnWidth=2000",
+    "sourceUrl": "https://www.soco.id/post/default/6524facb6c4018baad754a7c/rekomendasi-buku-bacaan-kesehatan-mental-2023/",
+    "coverSource": "www.soco.id",
+    "id": "112",
+    "coverFile": "assets/library-covers/112.jpg"
+  },
+  {
+    "title": "The Fate of the Earth",
+    "author": "Jonathan Schell",
+    "category": "general",
+    "coverUrl": "https://i.ebayimg.com/images/g/sDQAAOSwfbRkneum/s-l1200.jpg",
+    "sourceUrl": "https://www.ebay.com/itm/256121450589",
+    "coverSource": "www.ebay.com",
+    "id": "113",
+    "coverFile": "assets/library-covers/113.jpg"
+  },
+  {
+    "title": "The Geography of Nowhere",
+    "author": "James Howard Kunstler",
+    "category": "general",
+    "coverUrl": "https://baseec-img-mng.akamaized.net/images/item/origin/8655f6cea3ee00fa5a8ce1ee32f9c997.jpg?imformat=generic",
+    "sourceUrl": "https://librosmundo.theshop.jp/items/79140705",
+    "coverSource": "librosmundo.theshop.jp",
+    "id": "114",
+    "coverFile": "assets/library-covers/114.jpg"
+  },
+  {
+    "title": "The Structure of Multimodal Dialogue",
+    "author": "Taylor et al.",
+    "category": "general",
+    "id": "115"
+  },
+  {
+    "title": "The Tao of Physics",
+    "author": "Fritjof Capra",
+    "category": "general",
+    "coverUrl": "https://covers.openlibrary.org/b/id/6981251-L.jpg?default=false",
+    "sourceUrl": "https://openlibrary.org/works/OL3258255W",
+    "coverSource": "Open Library · matched title and author",
+    "id": "116",
+    "coverFile": "assets/library-covers/116.jpg"
+  },
+  {
+    "title": "The World Economy: History & Prospect",
+    "author": "W.W. Rostow",
+    "category": "general",
+    "sourceUrl": "https://books.google.com/books?id=H-RdAAAAIAAJ",
+    "coverSource": "Google Books",
+    "id": "117",
+    "coverAuditNote": "Rejected downloaded placeholder or interior page; replacement required."
+  }
+]
