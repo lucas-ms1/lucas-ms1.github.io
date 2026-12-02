@@ -1,257 +1,550 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lucas Sneller</title>
-  <meta name="description" content="Lucas Sneller — graduate student at Columbia University in QMSS and economics.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Lucas Sneller — Website Preview
+  </title>
   <style>
-    :root {
-      --paper: #e9e6de;
-      --panel: #f4f1ea;
-      --hero: #165f56;
-      --ink: #173a35;
-      --muted: #566965;
-      --line: #cfc7b5;
-      --cream: #f2e5c7;
-      --teal: #2a6a5f;
-      --soft: #efeae0;
-      --gold: #e7dbc0;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, ui-sans-serif, system-ui, sans-serif; line-height: 1.55; }
-    a { color: var(--teal); font-weight: 500; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    h1, h2, h3, p { margin-top: 0; }
-    h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; }
-
-    .site-shell { max-width: 1180px; margin: 0 auto; padding: 22px 28px 34px; }
-    .site-nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
-    .site-wordmark { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.25rem, 2.2vw, 1.85rem); font-weight: 500; letter-spacing: -0.02em; white-space: nowrap; }
-    .site-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 18px; }
-    .site-links a { color: var(--ink); }
-
-    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(220px, 0.55fr); gap: clamp(28px, 5vw, 74px); align-items: end; margin-inline: -28px; padding: clamp(38px, 7vw, 82px) 42px 42px; background: var(--hero); color: var(--cream); }
-    .hero-grid h1 { max-width: 760px; margin: 12px 0 20px; color: var(--cream); font-size: clamp(2.35rem, 5.6vw, 5.2rem); letter-spacing: -0.045em; line-height: 0.98; }
-    .hero-subtitle { max-width: 760px; margin-bottom: 18px; color: var(--cream); font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.15rem, 2vw, 1.55rem); font-style: italic; font-weight: 500; line-height: 1.35; }
-    .profile-panel { display: flex; align-items: center; justify-content: center; padding: 22px 0 22px 28px; border-left: 3px solid var(--gold); }
-    .profile-photo { display: block; width: min(100%, 290px); aspect-ratio: 1; border: 4px solid var(--cream); border-radius: 50%; object-fit: cover; }
-    .topic-line { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
-    .topic { padding: 6px 9px; border: 1px solid var(--cream); border-radius: 999px; color: var(--cream); font-size: 0.72rem; line-height: 1; }
-
-    .plain-band { padding: 30px 0 34px; border-bottom: 1px solid var(--line); }
-    .plain-band h2, .section-heading h2 { margin-bottom: 20px; font-size: clamp(1.8rem, 3vw, 2.8rem); letter-spacing: -0.025em; }
-    .about-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(240px, 0.45fr); gap: 40px; align-items: start; }
-    .about-copy { columns: 2; column-gap: 32px; color: var(--muted); }
-    .about-copy p { break-inside: avoid; }
-    .resume-panel { padding: 20px; background: var(--soft); border-left: 4px solid var(--teal); }
-    .resume-panel h3 { margin-bottom: 10px; font-size: 1.35rem; }
-    .resume-panel p { color: var(--muted); }
-
-    .work-band { margin-inline: -28px; padding: 30px 28px 34px; background: var(--panel); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
-    .section-heading h2 { margin-bottom: 0; }
-    .featured-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .project-card { display: flex; min-width: 0; min-height: 248px; flex-direction: column; padding: clamp(18px, 2.6vw, 28px); background: var(--soft); border-top: 3px solid var(--teal); }
-    .project-card h3 { margin: 10px 0 12px; font-size: clamp(1.3rem, 2.2vw, 1.85rem); line-height: 1.16; }
-    .project-card p, .support-item p { color: var(--muted); }
-    .project-card p { margin-bottom: 18px; line-height: 1.55; }
-    .project-meta { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.76rem; }
-    .support-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 14px; border-top: 1px solid var(--line); }
-    .support-item { min-width: 0; padding: 22px 24px 12px 0; border-right: 1px solid var(--line); }
-    .support-item + .support-item { padding-left: 24px; }
-    .support-item:nth-child(3n) { border-right: 0; }
-    .support-item h3 { margin: 8px 0 9px; font-size: 1.16rem; line-height: 1.25; }
-    .support-item p { font-size: 0.86rem; line-height: 1.5; }
-    .qualification { padding-left: 12px; border-left: 3px solid var(--teal); }
-    .wide-note { margin: 18px 0 0; padding: 14px 16px; background: var(--soft); border-left: 4px solid var(--teal); color: var(--muted); }
-    .footer-strip { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; padding-top: 26px; }
-    .footer-strip p { margin-bottom: 0; color: var(--muted); }
-    .contact-links { display: flex; flex-wrap: wrap; gap: 12px 22px; }
-
-    @media (max-width: 760px) {
-      .site-shell { padding-inline: 18px; }
-      .site-nav { align-items: flex-start; }
-      .site-links { gap: 7px 12px; }
-      .hero-grid { grid-template-columns: 1fr; gap: 24px; margin-inline: -18px; padding-inline: 24px; }
-      .profile-panel { max-width: 560px; }
-      .work-band { margin-inline: -18px; padding-inline: 18px; }
-      .section-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
-      .featured-grid, .support-grid, .about-grid { grid-template-columns: 1fr; }
-      .about-copy { columns: 1; }
-      .support-item, .support-item + .support-item { padding: 18px 0; border-right: 0; border-bottom: 1px solid var(--line); }
-      .support-item:last-child { border-bottom: 0; }
-      .footer-strip { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 460px) {
-      .site-nav { flex-direction: column; }
-      .site-links { justify-content: flex-start; }
-      .hero-grid h1 { font-size: 2.55rem; }
-    }
+   :root {
+  --green: #165f56;
+  --gold: #b6a16b;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background: white;
+  color: #222;
+  font: 17px/1.45 'Times New Roman',serif;
+  margin: 22px auto;
+  padding: 0 24px;
+  max-width: 1000px;
+}
+header {
+  text-align: center;
+}
+h1 {
+  font-size: 32px;
+  color: var(--green);
+  margin: 12px 0 2px;
+}
+header p {
+  margin: 3px 0;
+}
+nav {
+  margin: 14px 0;
+  font-size: 16px;
+}
+a {
+  color: var(--green);
+  text-decoration: underline;
+}
+a:visited {
+  color: #476353;
+}
+hr {
+  border: 0;
+  border-top: 1px solid var(--gold);
+  margin: 20px 0;
+}
+h2 {
+  font-size: 23px;
+  color: var(--green);
+  margin: 19px 0 9px;
+}
+h3 {
+  font-size: 18px;
+  margin: 15px 0 3px;
+}
+p {
+  margin: 5px 0 12px;
+}
+article {
+  margin: 0 0 17px;
+}
+small,.meta {
+  font-size: 14px;
+  color: #555;
+}
+ul {
+  padding-left: 25px;
+}
+li {
+  margin: 0 0 13px;
+}
+footer {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+.disclaimer {
+  font-size: 16px;
+  font-style: italic;
+}
+@media(max-width:600px) {
+  body {
+    margin: 12px auto;
+    padding: 0 16px;
+    font-size: 16px;
+  }
+  h1 {
+    font-size: 28px;
+  }
+}
+body {
+  margin: 0;
+  max-width: none;
+  padding: 0;
+  font-size: 17px;
+  display: flex;
+  align-items: stretch;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 205px;
+  flex: 0 0 205px;
+  background: var(--green);
+  padding: 30px 24px;
+  min-height: 100vh;
+  border-right: 3px solid var(--gold);
+}
+.sidebar img {
+  display: block;
+  width: 104px;
+  height: 104px;
+  object-fit: cover;
+  border: 1px solid #c9b77d;
+  margin: 0 auto 30px;
+}
+.sidebar nav {
+  position: sticky;
+  top: 25px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.sidebar a,.sidebar a:visited {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+}
+.sidebar a:hover {
+  text-decoration: underline;
+  color: #f2dca0;
+}
+main {
+  max-width: 1050px;
+  width: 100%;
+  padding: 20px 44px 30px;
+}
+header {
+  text-align: left;
+}
+header p {
+  font-size: 18px;
+}
+.meta,small {
+  font-size: 16px;
+  color: #3e3e3e;
+}
+#research ul {
+  font-size: 15px;
+  line-height: 1.35;
+  margin: 6px 0 12px;
+}
+#research li {
+  margin-bottom: 6px;
+}
+#research li p {
+  margin: 2px 0;
+}
+#projects li,#applied li {
+  margin-bottom: 18px;
+}
+#projects li p,#applied li p {
+  margin: 4px 0 7px;
+}
+#projects h3 {
+  color: var(--green);
+}
+@media(max-width:650px) {
+  body {
+    display: block;
+    margin: 0;
+    padding: 0;
+  }
+  .sidebar {
+    width: 100%;
+    min-height: 0;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-right: 0;
+    border-bottom: 2px solid var(--gold);
+  }
+  .sidebar img {
+    width: 70px;
+    height: 70px;
+    margin: 0;
+  }
+  .sidebar nav {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+  .sidebar a {
+    font-size: 15px;
+  }
+  main {
+    padding: 15px 20px;
+  }
+}
   </style>
-</head>
-<body>
-  <main class="site-shell">
-    <nav class="site-nav" aria-label="Primary navigation">
-      <div class="site-wordmark">Lucas Sneller</div>
-      <div class="site-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#course-projects">Course Projects</a>
-        <a href="#misc">Notes</a>
-        <a href="library.html">Library</a>
-        <a href="resume.html">Resume</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-
-    <header class="hero-grid">
-      <div>
-        <h1>Lucas Sneller</h1>
-        <p class="hero-subtitle">Graduate Student at Columbia University (QMSS, Economics) • Quantitative Social Science • Economics</p>
-        <div class="topic-line" aria-label="Research interests">
-          <span class="topic">Economics</span><span class="topic">Econometrics</span><span class="topic">Heterogeneous-Agent Macroeconomics</span><span class="topic">Labor Economics</span><span class="topic">Beliefs &amp; Information</span><span class="topic">Quantitative Social Science</span><span class="topic">Research Reproducibility</span><span class="topic">Python</span>
-        </div>
-      </div>
-      <aside class="profile-panel"><img class="profile-photo" src="headshot.jpg" alt="Portrait of Lucas Sneller"></aside>
-    </header>
-
-    <section class="plain-band" id="about">
-      <h2>About</h2>
-      <div class="about-grid">
-        <div class="about-copy">
-          <p>I am a graduate student at Columbia University in the QMSS program, where I continue developing my interests in economics, quantitative social science, and formal modeling. I graduated from Miami University, where I studied political science, philosophy, and economics and worked as a research assistant. My undergraduate work brought together substantive questions about institutions, behavior, and coordination with increasingly technical interests in econometrics, computational modeling, and mathematical approaches to strategic interaction.</p>
-          <p>Across my research and independent projects, I am especially interested in the “micro-to-macro” problem: how individual behavioral tendencies, informational frictions, and strategic incentives aggregate into complex outcomes in markets and political systems. That interest has led me toward work in game theory, mean field games, market microstructure, applied econometrics, and related areas of quantitative social science.</p>
-          <p>More broadly, I enjoy building modular research workflows that translate messy or unstructured information into reproducible analysis. Whether working on archival metadata pipelines, NLP classification, spatial economic analysis, or independent work in mathematical finance and econometrics, I am most motivated by projects that combine substantive curiosity with rigorous empirical or formal tools.</p>
-        </div>
-        <aside class="resume-panel"><h3>Resume</h3><p>View my background on the dedicated resume page or download the PDF version.</p><a href="resume.html">View Resume Page →</a><br><a href="resume.pdf" download>Download PDF</a></aside>
-      </div>
-    </section>
-
-    <section class="work-band" id="projects">
-      <div class="section-heading"><h2>Selected Work</h2></div>
-      <div class="featured-grid">
-        <article class="project-card">
-          <h3>Expectation Regimes in a Krusell–Smith Economy</h3>
-          <p>Implemented a common computational environment for comparing rational-expectations, bounded-foresight, and screened self-confirming expectation rules in a Krusell–Smith economy. Held the economic environment and solver protocol fixed across expectation rules and added admissibility, forecast, and welfare diagnostics.</p>
-          <a href="https://github.com/lucas-ms1/Expectation-Regimes-in-a-Krusell-Smith-Economy" target="_blank" rel="noopener noreferrer">View GitHub Repo →</a>
-          <div class="project-meta"><span>Computational Economics</span><span>Heterogeneous Agents</span><span>Macroeconomics</span><span>Python</span></div>
-        </article>
-        <article class="project-card">
-          <h3>Job Mobility Wage Ladder</h3>
-          <p>Built a reproducible descriptive analysis of weekly NLSY97 employment-origin transitions, baseline-risk accounting, accepted destinations, and qualified accepted-wage-change patterns, with explicit guardrails separating descriptive evidence from structural or causal interpretation.</p>
-          <a href="https://github.com/lucas-ms1/Job-Mobility-Wage-Ladder" target="_blank" rel="noopener noreferrer">View GitHub Repo →</a>
-          <div class="project-meta"><span>Labor Economics</span><span>NLSY97</span><span>Descriptive Analysis</span><span>Research Reproducibility</span></div>
-        </article>
-      </div>
-
-      <div class="support-grid">
-        <article class="support-item">
-          <h3>(Research Assistant) Bargaining Unit SOC Classification Project</h3>
-          <p>Automated NLP pipeline to classify NLRB bargaining unit descriptions. Combines hybrid retrieval, LLM-assisted classification, and prediction-powered inference for scalable occupational coding.</p>
-          <a href="https://github.com/lucas-ms1">View GitHub Repo →</a>
-        </article>
-        <article class="support-item">
-          <h3>(Research Assistant) DAAHO Metadata Pipeline</h3>
-          <p>Built, tested, and handed off an archival OCR and Dublin Core-aligned metadata pipeline for an Asian American history collection, including controlled-vocabulary checks, tiered provenance, CSV export, and an archivist review interface. The broader DAAHO project remains active at Miami University; my involvement concluded after I graduated and completed the technical handoff.</p>
-          <a href="https://daaho.lib.miamioh.edu/" target="_blank" rel="noopener noreferrer">View the DAAHO project website →</a>
-          <div class="project-meta"><span>Python</span><span>OCR</span><span>Vision Models</span><span>Flask</span></div>
-        </article>
-        <article class="support-item">
-          <h3>(Research Assistant) Butler Co. Parks — Economic Impact Report</h3>
-          <p>Spatial econometric analysis quantifying the economic and health impacts of public parks. Integrates GIS, time-series, and health data to estimate property value capitalization, with an interactive dashboard for exploratory review.</p>
-          <a href="https://github.com/lucas-ms1/Butler-Co-Parks-Economic-Impact-Report">View GitHub Repo →</a><br><a href="https://lucas-ms1.github.io/Economic-Impact-Report-Dashboard/">View Interactive Dashboard →</a>
-        </article>
-      </div>
-
-      <p class="wide-note">Outside of my classes and research assistant work, I also pursue independent interests in applied probability, statistical inference, stochastic analysis, mathematical finance, and econometrics. These independent projects reflect my interests and process rather than polished or institutionally sponsored results.</p>
-
-      <div class="support-grid">
-        <article class="support-item" id="strategic-persistent-information">
-          <h3>Persistent Information in Large Agent Populations: Scaling, Incentives, and Coordination</h3>
-          <p><strong>Lucas Sneller</strong><br>Independent working paper · Public v3 · September 12, 2026</p>
-          <p>I study how information deposits and production incentives shape a large population’s shared environment. One six-state model connects deterministic accumulation, rare common jumps, and their hybrid. Under uniform nontransferable opportunities and readiness paid before assignment, every pure Borel state-feedback Nash equilibrium has effort and aggregate artifact intensity bounded by O(1/N) almost everywhere along equilibrium play; continuous locally verified feedbacks satisfy the bound pointwise. Pure Borel Markov-perfect equilibria have unique values and induced state/count laws, while arbitrary strategy representatives may differ at isolated times. The history-dependent extension requires explicit monitoring and shadow-deviation assumptions. In a seeded, zero-board setting without routine deposits, a specified coordinated policy yields a positive per-capita welfare gain and retains common jumps. Creator credit implements the two-state benchmark but can fail with heterogeneous private states. The paper includes the probability foundations and proofs; its conclusions depend on the stated technology and institution.</p>
-          <p class="qualification">Developed independently with AI assistance; not peer reviewed.</p>
-          <a href="Persistent_Information_Scaling_Incentives_Coordination_v3_2026-09-12.pdf">Full working paper (PDF)</a><br>
-          <a href="Persistent_Information_Research_Summary_v3_2026-09-12.pdf">Research summary (PDF)</a>
-          <div class="project-meta"><span>Independent Research</span><span>Public Information</span><span>Game Theory</span><span>Applied Probability</span></div>
-        </article>
-        <article class="support-item">
-          <h3>Research Audit: Sentiment Feedback Asymmetry</h3>
-          <p>Audited and reconstructed an empirical-finance pipeline after uncovering a calendar-availability defect in inherited liquidity measures. Rebuilt daily-to-month liquidity measures, added calendar-integrity tests, manifest-bound outputs, and claim-level provenance controls; the correction overturned the prior headline. Technical reconstruction is complete; provenance and independent replication remain open.</p>
-          <p class="qualification"><strong>Research-audit / reproducibility case study.</strong> Not presented as a causal finance result or distributable replication package. Restricted data are not public.</p>
-          <div class="project-meta"><span>Research Audit</span><span>Reproducibility</span><span>Empirical Finance</span><span>Data Integrity</span></div>
-        </article>
-        <article class="support-item">
-          <h3>(Independent Project) Mean Field Game Modeling of Overconfidence in Financial Markets</h3>
-          <p>Draft on modeling overconfidence in financial markets through a dynamic mean field game framework with heterogeneous agents, stochastic control, and filtering methods to study how biased beliefs aggregate and affect market outcomes.</p>
-          <p class="qualification">Independent project pursued in my own time and out of personal interest. AI tools were used in a supporting role for coding implementation and editing, while the framing and responsibility for the work remain my own.</p>
-          <a href="https://github.com/lucas-ms1/Mean-Field-Game-Modeling-of-Overconfidence" target="_blank" rel="noopener noreferrer">View GitHub Repo →</a>
-          <div class="project-meta"><span>Mean Field Games</span><span>Stochastic Control</span><span>Kalman / EKF</span><span>Behavioral Finance</span><span>Python</span></div>
-        </article>
-        <article class="support-item">
-          <h3>(Independent Project) Double Machine Learning for Dynamic Panel Data</h3>
-          <p>Developed a double machine learning framework for inference in partially linear dynamic panels, including a blocked-time cross-fitting scheme with time buffers to respect serial dependence.</p>
-          <p class="qualification">Independent project pursued in my own time and out of personal interest. AI tools were used in a supporting role for coding implementation and editing, while the framing and responsibility for the work remain my own.</p>
-          <div class="project-meta"><span>Econometrics</span><span>DML</span><span>Python</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="plain-band" id="course-projects">
-      <h2>Course Projects</h2>
-      <div class="support-grid">
-        <article class="support-item">
-          <h3>ECO 317: Macro Data Suite (Static Demo)</h3>
-          <p>Streamlit-based macro time-series data and diagnostics tool. This version is a static preview that embeds precomputed outputs for portfolio display.</p>
-          <a href="projects/macro-data-suite/">View Static Demo →</a><br><a href="https://github.com/lucas-ms1/Macro-Project-1-Data-Suite" target="_blank" rel="noopener noreferrer">View GitHub Repo →</a>
-          <div class="project-meta"><span>Streamlit</span><span>Plotly</span><span>Time Series</span></div>
-        </article>
-        <article class="support-item">
-          <h3>ECO 317: Macro Model Solver (Static Demo)</h3>
-          <p>Solver and visualization interface for several macroeconomic models with empirical or calibrated parameterization. Static preview includes precomputed interactive figures.</p>
-          <a href="projects/macro-model-solver/">View Static Demo →</a><br><a href="https://github.com/lucas-ms1/ECO-317-Project-2---Model-Solver" target="_blank" rel="noopener noreferrer">View GitHub Repo →</a>
-          <div class="project-meta"><span>Streamlit</span><span>Plotly</span><span>Macroeconomics</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="plain-band" id="misc">
-      <h2>Notes, Competitions &amp; Miscellany</h2>
-      <div class="support-grid">
-        <article class="support-item">
-          <h3>MCM/ICM — Modeling Competition Submissions (Problems C &amp; F)</h3>
-          <p>Two full submissions from the MCM/ICM modeling competition:</p>
-          <p><strong>Problem F (Generative AI &amp; the Workforce):</strong> built a tasks-based model to project how GenAI shifts occupational demand under multiple scenarios and translated results into institution-specific recommendations.</p>
-          <p><strong>Problem C (Data With The Stars):</strong> inferred latent weekly fan vote shares from judges’ scores and elimination outcomes, compared voting rules, and evaluated alternative mechanisms.</p>
-          <a href="Modeling%20Comp%20Copy.pdf?v=2026-02-16">Problem F PDF</a>
-          <div class="project-meta"><span>MCM / ICM</span><span>Modeling</span><span>Labor Econ</span><span>Voting Systems</span></div>
-        </article>
-        <article class="support-item">
-          <h3>Measure Theory — Course Notes</h3>
-          <p>Course notes for measure theory based on Sheldon Axler’s <em>Measure, Integration, and Real Analysis</em>.</p>
-          <a href="measuretheorynotes.pdf?v=2026-02-18" download>[Download PDF]</a><br><a href="measuretheorynotes.pdf?v=2026-02-18">Open in Browser</a>
-          <div class="project-meta"><span>Measure Theory</span><span>Real Analysis</span><span>Probability</span></div>
-        </article>
-        <article class="support-item">
-          <h3>My Favorite Putnam Exam Problems and Solutions</h3>
-          <p>A short document collecting problems I especially enjoyed while preparing for the Putnam, including my favorite problem from my own attempt.</p>
-          <a href="Putnam_A3-1.pdf" download>[Download PDF]</a><br><a href="Putnam_A3-1.pdf">Open in Browser</a>
-          <div class="project-meta"><span>Putnam</span></div>
-        </article>
-      </div>
-    </section>
-
-    <footer class="footer-strip" id="contact">
-      <p>Contact</p>
-      <div class="contact-links"><a href="mailto:lms2366@columbia.edu">lms2366@columbia.edu</a><a href="https://www.linkedin.com/in/lucas-sneller-38b19124a/">lucas-sneller-38b19124a</a></div>
-    </footer>
+ </head>
+ <body>
+  <aside class="sidebar">
+   <img alt="Lucas Sneller" height="104" src="/headshot.jpg" width="104"/>
+   <nav>
+    <a href="#about">
+     About
+    </a>
+    <a href="#research">
+     Research
+    </a>
+    <a href="/library.html">
+     Library
+    </a>
+    <a href="/resume.html">
+     Resume
+    </a>
+   </nav>
+  </aside>
+  <main>
+   <div class="preview">
+    Local design preview — not live
+   </div>
+   <header>
+    <h1>
+     Lucas Sneller
+    </h1>
+    <p>
+     Graduate Student and Research Assistant at Columbia University (QMSS, Economics)
+    </p>
+   </header>
+   <hr/>
+   <section id="about">
+    <h2>
+     About
+    </h2>
+    <p>
+     I’m a master’s student in Quantitative Methods in the Social Sciences (QMSS) at Columbia University. I studied political science, philosophy, and economics at Miami University, where I also worked as a research assistant across multiple departments.
+    </p>
+    <p>
+     My interests center on how individual behaviors, information, and incentives generate aggregate outcomes in markets and political institutions. I am particularly interested in game theory, mean field games, market microstructure, econometrics, and applied probability. My research and project experience also spans archival data, natural language processing, spatial economics, and mathematical finance.
+    </p>
+    <p>
+     <strong>
+      Research interests:
+     </strong>
+     Economics of information, applied probability, stochastic control, game theory, and network econometrics.
+    </p>
+    <p>
+     <a href="/resume.html">
+      Resume
+     </a>
+     ·
+     <a href="/resume.pdf">
+      PDF
+     </a>
+    </p>
+   </section>
+   <hr/>
+   <section id="research">
+    <h2>
+     Research Experience
+    </h2>
+    <h3>
+     Columbia University
+    </h3>
+    <p class="meta">
+     Research Assistant at ISERP · Caterina Chiopris
+    </p>
+    <h3>
+     Miami University
+    </h3>
+    <p class="meta">
+     Research Assistant
+    </p>
+    <ul>
+     <li>
+      <strong>
+       Butler County Parks — Economic Impact Report
+      </strong>
+      <p>
+       Spatial analysis of public parks, health outcomes and property values using GIS and economic data.
+      </p>
+      <a href="https://github.com/lucas-ms1/Butler-Co-Parks-Economic-Impact-Report">
+       Repository
+      </a>
+      ·
+      <a href="https://lucas-ms1.github.io/Economic-Impact-Report-Dashboard/">
+       Dashboard
+      </a>
+     </li>
+     <li>
+      <strong>
+       Bargaining Unit SOC Classification Project
+      </strong>
+      <p>
+       NLP-based occupational classification of NLRB bargaining unit descriptions using retrieval, language models and prediction-powered inference.
+      </p>
+      <a href="https://github.com/lucas-ms1">
+       GitHub
+      </a>
+     </li>
+     <li>
+      <strong>
+       DAAHO Metadata Pipeline
+      </strong>
+      <p>
+       Archival OCR and Dublin Core metadata workflows with vocabulary validation, provenance, CSV export and archivist review. The pipeline was handed off after graduation; the collection project continues at Miami.
+      </p>
+      <a href="https://daaho.lib.miamioh.edu/">
+       Project website
+      </a>
+     </li>
+    </ul>
+   </section>
+   <hr/>
+   <section id="projects">
+    <h2>
+     Independent Research and Projects
+    </h2>
+    <p class="disclaimer">
+     Alongside my formal research appointments and coursework, I pursue independent research and computational projects motivated by my own academic interests. Unless otherwise indicated, these projects are not institutionally sponsored or peer reviewed. They are presented as preliminary work, explorations of my interests, and examples of my research process.
+    </p>
+    <ul>
+     <li>
+      <strong>
+       Persistent Information in Large Agent Populations: Scaling, Incentives, and Coordination
+      </strong>
+      <p class="meta">
+       Independent working paper · Public v3 · September 12, 2026
+      </p>
+      <p>
+       A model of information accumulation, costly production and strategic coordination in large populations. Studies scaling of equilibrium effort, state and count laws, coordinated welfare gains, and creator credit under specific institutional assumptions. Independently developed with AI assistance; not peer reviewed.
+      </p>
+      <a href="/Persistent_Information_Scaling_Incentives_Coordination_v3_2026-09-12.pdf">
+       Working paper (PDF)
+      </a>
+      ·
+      <a href="/Persistent_Information_Research_Summary_v3_2026-09-12.pdf">
+       Research summary (PDF)
+      </a>
+     </li>
+     <li>
+      <strong>
+       Dynamic-Panel Double Machine Learning
+      </strong>
+      <p>
+       I study how to use machine learning to estimate a treatment effect in a dynamic panel when observations close together in time are dependent. The paper develops a method that leaves a buffer between training and test periods and establishes a normal limit under stated assumptions. In a 500-replication simulation matched to the theory, the estimate recovered the true effect on average, but nominal 95% intervals covered it only 93% of the time. I used AI assistance for implementation and editing.
+      </p>
+     </li>
+     <li>
+      <strong>
+       Amountle
+      </strong>
+      <p class="meta">
+       In development · Faculty sponsor: Professor Michael Woodford
+      </p>
+      <p>
+       An early-stage research project on magnitude estimation, feedback, and learning, with Professor Michael Woodford, using a large dataset of player responses from Amountle and related .dle-style games.
+      </p>
+     </li>
+    </ul>
+   </section>
+   <hr/>
+   <section id="applied">
+    <h2>
+     Applied Work
+    </h2>
+    <ul>
+     <li>
+      <strong>
+       Signature Quant Lab
+      </strong>
+      <p>
+       I use path signatures, which summarize how a sequence moves over time, to study lead–lag signals in controlled synthetic markets. I built a test workflow to compare methods and check what changes when I vary the simulation or the evaluation rule. One audit shows that reordering independent episodes can reverse which strategy looks better by drawdown, even when their profit-and-loss distributions are unchanged.
+      </p>
+     </li>
+    </ul>
+   </section>
+   <hr/>
+   <section id="additional-projects">
+    <h2>
+     Additional Independent Projects
+    </h2>
+    <ul>
+     <li>
+      <strong>
+       Early-Career Job Mobility and Wage Growth
+      </strong>
+      <p>
+       A public-use NLSY97 pilot tracking weekly job transitions and wage changes. I’m pursuing access to restricted geocodes for a larger paper on how local labor markets shape early-career mobility.
+      </p>
+      <a href="https://github.com/lucas-ms1/Job-Mobility-Wage-Ladder">
+       Repository
+      </a>
+     </li>
+     <li>
+      <strong>
+       Expectation Regimes in a Krusell–Smith Economy
+      </strong>
+      <p>
+       Comparison of rational expectations, bounded foresight and screened self-confirming expectations in a shared heterogeneous-agent computational economy, with forecast and welfare diagnostics.
+      </p>
+      <a href="https://github.com/lucas-ms1/Expectation-Regimes-in-a-Krusell-Smith-Economy">
+       Repository
+      </a>
+     </li>
+     <li>
+      <strong>
+       Mean Field Game Modeling of Overconfidence in Financial Markets
+      </strong>
+      <p>
+       Dynamic mean field game exploration of biased beliefs, heterogeneous agents, stochastic control and filtering. AI assistance supported implementation and editing; the framing and responsibility remain my own.
+      </p>
+      <a href="https://github.com/lucas-ms1/Mean-Field-Game-Modeling-of-Overconfidence">
+       Repository
+      </a>
+     </li>
+     <li>
+      <strong>
+       Research Audit: Sentiment Feedback Asymmetry
+      </strong>
+      <p>
+       Reconstruction of an empirical finance pipeline after a defect in liquidity-measure calendar availability overturned its earlier headline. Includes integrity testing and provenance controls. Independent replication remains open; restricted data are not publicly distributed. This is a reproducibility case study, not a causal result.
+      </p>
+     </li>
+    </ul>
+   </section>
+   <hr/>
+   <section id="course">
+    <h2 id="course-projects">
+     Course Projects
+    </h2>
+    <ul>
+     <li>
+      <strong>
+       ECO 317: Macro Data Suite
+      </strong>
+      <p>
+       Macro time-series diagnostics and precomputed interactive outputs.
+      </p>
+      <a href="/projects/macro-data-suite/">
+       Static demo
+      </a>
+      ·
+      <a href="https://github.com/lucas-ms1/Macro-Project-1-Data-Suite">
+       Repository
+      </a>
+     </li>
+     <li>
+      <strong>
+       ECO 317: Macro Model Solver
+      </strong>
+      <p>
+       Computational solutions and visualizations of calibrated macroeconomic models.
+      </p>
+      <a href="/projects/macro-model-solver/">
+       Static demo
+      </a>
+      ·
+      <a href="https://github.com/lucas-ms1/ECO-317-Project-2---Model-Solver">
+       Repository
+      </a>
+     </li>
+    </ul>
+   </section>
+   <hr/>
+   <section id="notes">
+    <h2 id="misc">
+     Notes, Competitions and Miscellany
+    </h2>
+    <ul>
+     <li>
+      <strong>
+       MCM/ICM Modeling Competition
+      </strong>
+      <p>
+       Problem F: Generative AI and occupational demand. Problem C: latent fan votes and alternative voting mechanisms.
+      </p>
+      <a href="/Modeling%20Comp%20Copy.pdf">
+       Problem F PDF
+      </a>
+      ·
+      <a href="https://github.com/lucas-ms1/ICM-MCM-Competition-2026">
+       Repository
+      </a>
+     </li>
+     <li>
+      <a href="/measuretheorynotes.pdf">
+       Measure Theory — Course Notes
+      </a>
+      <p>
+       Notes based on Sheldon Axler's
+       <i>
+        Measure, Integration, and Real Analysis.
+       </i>
+      </p>
+     </li>
+     <li>
+      <a href="/Putnam_A3-1.pdf">
+       My Favorite Putnam Exam Problems and Solutions
+      </a>
+     </li>
+    </ul>
+   </section>
+   <hr/>
+   <section id="library">
+    <h2>
+     Personal Library
+    </h2>
+    <p>
+     A collection of books and textbooks from my personal library, reflecting my academic interests and reading.
+    </p>
+    <p>
+     <a href="/library.html">
+      Browse my interactive bookshelf
+     </a>
+    </p>
+   </section>
+   <hr/>
+   <footer id="contact">
+    <a href="mailto:lms2366@columbia.edu">
+     Email
+    </a>
+    ·
+    <a href="https://github.com/lucas-ms1">
+     GitHub
+    </a>
+    ·
+    <a href="https://www.linkedin.com/in/lucas-sneller-38b19124a/">
+     LinkedIn
+    </a>
+    ·
+    <a href="/resume.html">
+     Resume
+    </a>
+    <p>
+     Lucas Sneller
+    </p>
+   </footer>
   </main>
-</body>
+ </body>
 </html>
