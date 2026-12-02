@@ -19,13 +19,17 @@ from streamlit_capture import dump_widget_calls, run_streamlit_script
 ROOT = Path(__file__).resolve().parents[1]
 VENDOR_DIR = ROOT / "vendor"
 
+UNDERGRAD_REPO = "https://github.com/lucas-ms1/Undergraduate-Projects.git"
+
 MACRO_DATA_SUITE = {
     "slug": "macro-data-suite",
-    "repo_url": "https://github.com/lucas-ms1/Macro-Project-1-Data-Suite.git",
+    "folder": "Econ - Macro - Data Suite Report",
+    "repo_url": "https://github.com/lucas-ms1/Undergraduate-Projects/tree/main/Econ%20-%20Macro%20-%20Data%20Suite%20Report",
 }
 MACRO_MODEL_SOLVER = {
     "slug": "macro-model-solver",
-    "repo_url": "https://github.com/lucas-ms1/ECO-317-Project-2---Model-Solver.git",
+    "folder": "Econ - Macro - Model Solver",
+    "repo_url": "https://github.com/lucas-ms1/Undergraduate-Projects/tree/main/Econ%20-%20Macro%20-%20Model%20Solver",
 }
 
 
@@ -662,20 +666,20 @@ def main(argv: list[str]) -> int:
         ap.error("Choose --all or a specific project flag.")
 
     if args.print_widgets:
-        repo_path = ensure_cloned(MACRO_MODEL_SOLVER["repo_url"], dest_dir=args.vendor_dir)
+        repo_path = ensure_cloned(UNDERGRAD_REPO, dest_dir=args.vendor_dir) / MACRO_MODEL_SOLVER["folder"]
         entry = find_entrypoint(repo_path)
         cap = run_streamlit_script(entry, press_all_buttons=True, record_widgets=True, extra_sys_path=[repo_path])
         print(dump_widget_calls(cap.widget_calls))
         return 0
 
     if do_data:
-        repo_path = ensure_cloned(MACRO_DATA_SUITE["repo_url"], dest_dir=args.vendor_dir)
+        repo_path = ensure_cloned(UNDERGRAD_REPO, dest_dir=args.vendor_dir) / MACRO_DATA_SUITE["folder"]
         export_macro_data_suite(
             repo_path, site_project_dir=ROOT / "projects" / MACRO_DATA_SUITE["slug"], repo_url=MACRO_DATA_SUITE["repo_url"]
         )
 
     if do_solver:
-        repo_path = ensure_cloned(MACRO_MODEL_SOLVER["repo_url"], dest_dir=args.vendor_dir)
+        repo_path = ensure_cloned(UNDERGRAD_REPO, dest_dir=args.vendor_dir) / MACRO_MODEL_SOLVER["folder"]
         export_macro_model_solver(
             repo_path,
             site_project_dir=ROOT / "projects" / MACRO_MODEL_SOLVER["slug"],
