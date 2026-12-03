@@ -17,8 +17,27 @@
     }
     iframe { width: 100%; height: 100%; border: none; }
   </style>
+  <link rel="stylesheet" href="site-shell.css">
 </head>
-<body>
+<body class="site-layout">
+  <aside class="sidebar">
+   <img alt="Lucas Sneller" height="104" src="headshot.jpg" width="104"/>
+   <nav aria-label="Site navigation">
+    <a href="index.html#about">
+     About
+    </a>
+    <a href="index.html#research">
+     Research
+    </a>
+    <a href="library.html">
+     Library
+    </a>
+    <a href="resume.html" aria-current="page">
+     Resume
+    </a>
+   </nav>
+  </aside>
+  <main class="site-content">
 
   <h1>Resume</h1>
 
@@ -37,5 +56,6 @@
     <p class="muted">&copy; 2026 Lucas Sneller</p>
   </footer>
 
+  </main>
 </body>
 </html>

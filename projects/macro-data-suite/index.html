@@ -124,8 +124,27 @@
       overflow: auto;
     }
   </style>
+  <link rel="stylesheet" href="../../site-shell.css">
 </head>
-<body>
+<body class="site-layout">
+  <aside class="sidebar">
+   <img alt="Lucas Sneller" height="104" src="../../headshot.jpg" width="104"/>
+   <nav aria-label="Site navigation">
+    <a href="../../index.html#about">
+     About
+    </a>
+    <a href="../../index.html#research">
+     Research
+    </a>
+    <a href="../../library.html">
+     Library
+    </a>
+    <a href="../../resume.html">
+     Resume
+    </a>
+   </nav>
+  </aside>
+  <main class="site-content">
 
   <header class="card">
     <h1>Macro Data Suite — Static Demo</h1>
@@ -335,6 +354,7 @@ streamlit run streamlit_app.py</code></pre>
     }
     loadManifest();
   </script>
+  </main>
 </body>
 </html>
 

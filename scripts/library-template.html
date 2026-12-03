@@ -22,8 +22,27 @@
       .author { margin-left: 20px; }
     }
   </style>
+  <link rel="stylesheet" href="site-shell.css">
 </head>
-<body>
+<body class="site-layout">
+  <aside class="sidebar">
+   <img alt="Lucas Sneller" height="104" src="headshot.jpg" width="104"/>
+   <nav aria-label="Site navigation">
+    <a href="index.html#about">
+     About
+    </a>
+    <a href="index.html#research">
+     Research
+    </a>
+    <a href="library.html" aria-current="page">
+     Library
+    </a>
+    <a href="resume.html">
+     Resume
+    </a>
+   </nav>
+  </aside>
+  <main class="site-content">
 
   <h1>Personal Library</h1>
   <p class="muted">A collection of texts that have shaped my thinking in mathematics, economics, and philosophy.</p>
@@ -210,5 +229,6 @@
     <p class="muted" style="text-align: center; margin-top: 40px;">&copy; 2026 Lucas Sneller</p>
   </footer>
 
+  </main>
 </body>
 </html>
